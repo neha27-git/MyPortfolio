@@ -4,7 +4,7 @@ Welcome to my personal portfolio repository!
 
 I am an **Aspiring Web Developer** with a B.Tech in Computer Science and Engineering. This portfolio showcases my skills, educational background, projects, certifications, and journey into web development.
 
-🌐 **Live Portfolio:** [Add your GitHub Pages link here]
+🌐 **Live Portfolio:** [[(https://neha27-git.github.io/MyPortfolio/)]](https://neha27-git.github.io/MyPortfolio/)
 
 ## About the Portfolio
 
